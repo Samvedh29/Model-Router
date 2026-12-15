@@ -1,0 +1,7 @@
+.env
+.cache/
+spend_tracker.json
+__pycache__/
+*.pyc
+.venv/
+venv/
